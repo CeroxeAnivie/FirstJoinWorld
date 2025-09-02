@@ -1,0 +1,17 @@
+name: FirstJoinWorld
+version: 1.0
+main: fun.ceroxe.firstJoinWorld.FirstJoinWorld
+api-version: 1.13
+authors: [Ceroxe]
+description: 记录玩家首次进入特定世界并执行命令
+
+commands:
+  fjw:
+    description: FirstJoinWorld 插件命令
+    usage: /<command> reload
+    permission: firstjoinworld.reload
+
+permissions:
+  firstjoinworld.reload:
+    description: 允许重载插件配置
+    default: op

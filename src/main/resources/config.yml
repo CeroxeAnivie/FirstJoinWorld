@@ -1,0 +1,26 @@
+# 世界配置 - 只有这里列出的世界才会被检测
+# 如果您只想检测生存世界，只需要配置 world
+# 如果您想检测多个世界，可以添加多个配置项
+worlds:
+  # 生存世界配置
+  world:
+    commands:
+      - command: "say {player} 首次进入了生存世界!"
+        as-console: true
+      - command: "give {player} diamond 1"
+        as-console: true
+
+  # 如果您也想检测其他世界，可以添加如下配置
+  # nether:
+  #   commands:
+  #     - command: "say {player} 首次进入了地狱!"
+  #       as-console: true
+  #     - command: "effect give {player} fire_resistance 30 1"
+  #       as-console: true
+  #
+  # end:
+  #   commands:
+  #     - command: "say {player} 首次进入了末地!"
+  #       as-console: true
+  #     - command: "give {player} elytra 1"
+  #       as-console: false
